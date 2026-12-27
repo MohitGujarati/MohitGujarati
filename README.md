@@ -22,10 +22,11 @@
     <td width="55%" valign="top">
       <h2>👨‍💻 About Me</h2>
       <ul>
-        <li>📍 Based in Arizona and New York, USA | Roots in India</li>
-        <li>🎓 Master's in Computer Science Engineer @ <b>Long Island University, Brooklyn</b> (2024 - 2026)</li>
-        <li>📱 Specialized in <b>Android development and web-development</b></li>
-        <li>🚀 Passionate about tech that improves daily life</li>
+        <li> Based in Arizona and New York, USA | Roots in India</li>
+        <li> Master's in Computer Science Engineer @ <b>Long Island University, Brooklyn</b> (2024 - 2026)</li>
+        <li> GPA and Certificates: 3.9 GPA and Excellence Award in Graduate Computer Science by LIU Brooklyn, Kotlin Professional Certificate by JetBrains. </li>
+        <li> Specialized in <b>Android development and web-development</b></li>
+        <li> Passionate about tech that improves daily life</li>
       </ul>
       <br>
       <p align="center"><i>Passionate about building the next generation of user-centered apps.</i></p>
